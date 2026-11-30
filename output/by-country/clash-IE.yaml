@@ -16,7 +16,7 @@ proxies:
     public-key: kka6kazYL9plTzCtPdFAWXxGFgdXYPcoJH47kCFNimI
     short-id: 388b930d
   servername: addons.mozilla.org
-  client-fingerprint: edge
+  client-fingerprint: firefox
 - name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
   server: 83.141.74.58
   port: 443
