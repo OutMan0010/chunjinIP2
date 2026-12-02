@@ -4,59 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
-  server: 172.64.88.98
+- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  server: 12.217.32.106
   port: 443
   udp: true
-  type: vless
-  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
-  tls: true
-  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  type: trojan
+  password: 5DBEA857D0AAD6AF2D056DC38500E67E
+  sni: a7x2a06a22.boredgamings.xyz
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
-    headers:
-      Host: 1v5vp5jsq611a5dsm.pages.dev
-- name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  server: 18.135.15.16
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  server: 8.220.81.25
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
-  server: 211.178.105.134
-  port: 6123
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qwerREWQ@@
-- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
-  server: 52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  server: 116.48.34.227
   port: 443
   udp: true
   type: hysteria2
-  password: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
-  sni: 52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
-  server: 237e741f-tpneo0-tpkogt-1ryup.nw4.hyhuawei.com
+  password: 3be8cba8-b721-11ec-8b04-f23c91cfbbc9
+  sni: 3362983f-tpneo0-twuk0i-1hzyr.hk3.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
+  server: dc5d989c-tmm5c0-tzxeoy-hns7.nw4.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: 3ee091ca-ab9c-11ef-a791-f23c9164ca5d
-  sni: 237e741f-tpneo0-tpkogt-1ryup.nw4.hyhuawei.com
+  password: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
+  sni: dc5d989c-tmm5c0-tzxeoy-hns7.nw4.hyhuawei.com
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -64,7 +36,7 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaohe
+- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   udp: true
@@ -72,31 +44,58 @@ proxies:
   password: 0324fbc29561
   sni: px.ads.linkedin.com
   skip-cert-verify: true
+- name: 🇺🇸 美国 (United States) 06 (家宽) - xiaohe
+  server: 66.253.5.140
+  port: 443
+  udp: true
+  type: vless
+  uuid: a3539939-c3f7-4d9e-a373-55bb3591f035
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: z1WoBfyDtZcI4DNXp4EA32NQl7n0s44QM9xoGY4S6CY
+    short-id: d0dc4dceed180046
+  servername: www.latimes.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 07 (移动家宽) - xiaohe
+  server: 47.254.170.95
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 08 (移动家宽) - xiaohe
+  server: 47.254.128.109
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 06 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 07 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 08 (移动家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 06 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 07 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 08 (移动家宽) - xiaohe
 rules:
 - MATCH,PROXIES
