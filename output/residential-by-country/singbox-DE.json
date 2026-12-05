@@ -14,31 +14,23 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
-      "server": "16.61.237.83",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
-      "server": "18.134.246.224",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe",
-      "server": "47.254.149.216",
+      "server": "47.254.128.109",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe",
-      "server": "47.254.143.169",
+      "tag": "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
+      "server": "47.254.170.95",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe",
+      "server": "47.254.149.216",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
@@ -51,8 +43,7 @@
         "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe",
-        "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe"
+        "🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe"
       ]
     },
     {
@@ -62,8 +53,7 @@
         "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe",
-        "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe"
+        "🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
