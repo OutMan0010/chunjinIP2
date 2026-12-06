@@ -12,35 +12,24 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
 - name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  server: 47.254.128.109
+  server: 47.254.149.88
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  server: 47.254.170.95
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
+  server: zhilegelian444.bpca2026.top
   port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe
-  server: 47.254.149.216
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
-  server: 71cef67c-tpwo00-tr6hvd-tng5.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 2ec58858-976b-11ea-82ef-f23c9164ca5d
-  sni: 71cef67c-tpwo00-tr6hvd-tng5.nw4.hyhuawei.com
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
+  network: ws
+  ws-opts:
+    path: /images
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -48,8 +37,15 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe
-  server: ibsdsf.df6h451rh.xin
+- name: 🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe
+  server: 47.254.149.216
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
+  server: rtifgjdr.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
@@ -63,11 +59,10 @@ proxy-groups:
   - AUTO
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -75,10 +70,9 @@ proxy-groups:
   proxies:
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
