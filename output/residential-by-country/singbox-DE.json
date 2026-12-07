@@ -6,22 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
-      "server": "3.8.215.242",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
-      "server": "18.132.41.122",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
       "server": "107.151.141.229",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -29,48 +13,24 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe",
-      "server": "89.127.3.124",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe",
-      "server": "47.254.128.109",
+      "tag": "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
+      "server": "47.254.148.169",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe",
-      "server": "18.171.135.137",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 07 (移动家宽) - xiaohe",
-      "server": "47.254.170.95",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 08 (移动家宽) - xiaohe",
-      "server": "18.170.97.53",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 09 (移动家宽) R50 - xiaohe",
+      "tag": "🇩🇪 德国 (Germany) 03 (移动家宽) R50 - xiaohe",
       "server": "47.254.149.216",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe",
+      "server": "47.254.183.65",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
@@ -82,13 +42,8 @@
         "auto",
         "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe",
-        "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 07 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 08 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 09 (移动家宽) R50 - xiaohe"
+        "🇩🇪 德国 (Germany) 03 (移动家宽) R50 - xiaohe",
+        "🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe"
       ]
     },
     {
@@ -97,13 +52,8 @@
       "outbounds": [
         "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 04 (移动家宽) R50 - xiaohe",
-        "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 07 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 08 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 09 (移动家宽) R50 - xiaohe"
+        "🇩🇪 德国 (Germany) 03 (移动家宽) R50 - xiaohe",
+        "🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
