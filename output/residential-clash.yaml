@@ -5,66 +5,33 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
-  server: 47.254.149.88
+  server: 8.220.81.25
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  server: 34.251.50.14
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
   server: 8.209.117.187
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  server: 15.237.216.112
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-- name: 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
-  server: 47.254.183.65
+- name: 🇩🇪 德国 (Germany) 03 (移动家宽) R50 - xiaohe
+  server: 47.254.149.88
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
-  server: gsqsjwwszgbkfgdybf.jiedddym.com
+- name: 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
+  server: 34.251.50.14
   port: 443
   udp: true
-  type: vless
-  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qcVtiURELFeaLP4eenkrgcRSeT55_JdMC0sxIJfH1wo
-    short-id: c30f48f551c0b88d
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-- name: 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe
-  server: wwzgtysbrdrhflgjddmhxc.jiedddym.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: wZWWm4s3AKl0Taz_7E49wM_N5orGcsERB9YXqiqngU0
-    short-id: b0953dfd509de692
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -72,11 +39,8 @@ proxy-groups:
   - AUTO
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 03 (移动家宽) R50 - xiaohe
   - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -84,10 +48,7 @@ proxy-groups:
   proxies:
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 03 (移动家宽) R50 - xiaohe
   - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
