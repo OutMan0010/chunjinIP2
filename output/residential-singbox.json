@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
-      "server": "108.129.75.177",
+      "server": "18.202.222.229",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
@@ -14,6 +14,22 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
+      "server": "18.195.253.192",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
+      "server": "13.38.64.168",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe",
       "server": "18.132.35.164",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -21,37 +37,50 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
-      "server": "8.209.100.119",
+      "tag": "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe",
+      "server": "35.180.136.35",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe",
-      "server": "34.244.172.79",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+      "tag": "🇰🇷 韩国 (South Korea) 06 (家宽) - xiaohe",
+      "server": "49.254.204.133",
+      "server_port": 1774,
+      "method": "aes-256-cfb",
+      "password": "1234!@#$"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe",
-      "server": "18.130.13.61",
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe",
+      "server": "154.9.247.40",
       "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
+          "short_id": "67e88077ab331caa"
+        }
+      }
     },
     {
       "type": "trojan",
-      "tag": "🇰🇷 韩国 (South Korea) 06 (家宽) - xiaohe",
-      "server": "ddrr2.tube-cat.com",
-      "server_port": 25476,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 08 (家宽) - xiaohe",
+      "server": "hkff.fzvip1.com",
+      "server_port": 27110,
+      "password": "9ec9f3de-cb43-418e-9377-22e5e404c784",
       "tls": {
         "enabled": true,
-        "server_name": "r.KR3.cat.bilibili.com",
+        "server_name": "www.biliimg.com",
         "insecure": true
       }
     },
@@ -64,8 +93,10 @@
         "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe",
-        "🇰🇷 韩国 (South Korea) 06 (家宽) - xiaohe"
+        "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe",
+        "🇰🇷 韩国 (South Korea) 06 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 08 (家宽) - xiaohe"
       ]
     },
     {
@@ -76,8 +107,10 @@
         "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe",
-        "🇰🇷 韩国 (South Korea) 06 (家宽) - xiaohe"
+        "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe",
+        "🇰🇷 韩国 (South Korea) 06 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 08 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
