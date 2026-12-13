@@ -5,54 +5,54 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
+  server: 54.154.184.35
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
   server: 35.177.221.187
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  server: 54.194.198.81
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - name: 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  server: 15.236.226.83
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-- name: 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  server: 3.9.165.54
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
-  server: 34.240.190.51
+  server: 3.252.125.160
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
+- name: 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
   server: 13.37.225.213
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-- name: 🇩🇪 德国 (Germany) 07 (移动家宽) - xiaohe
-  server: 51.44.212.114
+- name: 🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe
+  server: 13.39.242.163
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- name: 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
+  server: 108.131.68.131
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇩🇪 德国 (Germany) 07 (移动家宽) R50 - xiaohe
+  server: 34.245.34.67
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,9 +62,9 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe
   - 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 07 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 07 (移动家宽) R50 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -74,8 +74,8 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe
   - 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 07 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 07 (移动家宽) R50 - xiaohe
 rules:
 - MATCH,PROXIES
