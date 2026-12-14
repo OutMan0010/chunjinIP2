@@ -5,64 +5,64 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
-  server: 54.154.184.35
+  server: 54.217.18.186
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  server: 35.177.221.187
+- name: 🇩🇪 德国 (Germany) 02 (移动家宽) R50 - xiaohe
+  server: 3.79.231.35
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - name: 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  server: 3.252.125.160
+  server: 54.247.223.133
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - name: 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  server: 13.37.225.213
+  server: 34.240.190.51
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-- name: 🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe
-  server: 13.39.242.163
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
+  server: 15.237.142.154
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 - name: 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
-  server: 108.131.68.131
+  server: 3.70.70.220
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - name: 🇩🇪 德国 (Germany) 07 (移动家宽) R50 - xiaohe
-  server: 34.245.34.67
+  server: 51.44.166.110
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) R50 - xiaohe
   - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe
+  - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 07 (移动家宽) R50 - xiaohe
 - name: AUTO
@@ -71,10 +71,10 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) R50 - xiaohe
   - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 05 (移动家宽) R50 - xiaohe
+  - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 07 (移动家宽) R50 - xiaohe
 rules:
