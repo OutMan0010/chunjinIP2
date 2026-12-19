@@ -19,6 +19,15 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
+- name: 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
+  server: 68.164.173.83
+  port: 2083
+  udp: true
+  type: vless
+  uuid: c43dd787-b10a-42cc-9209-8e0e8d3c385f
+  network: grpc
+  grpc-opts:
+    grpc-service-name: service-c0a9d9d7eb6d
 proxy-groups:
 - name: PROXIES
   type: select
@@ -26,6 +35,7 @@ proxy-groups:
   - AUTO
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -33,5 +43,6 @@ proxy-groups:
   proxies:
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
