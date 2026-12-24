@@ -4,7 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 新加坡 (Singapore) 01 (家宽) - xiaohe
+- name: 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
+  server: 34.241.244.177
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: ids8OqmKieWf4/K+wufhH7vs32vcCkKMzZfTm6z0KYs=
+- name: 🇸🇬 新加坡 (Singapore) 02 (家宽) - xiaohe
   server: 195.133.135.238
   port: 10086
   udp: true
@@ -12,7 +19,14 @@ proxies:
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
   alterId: 0
   cipher: auto
-- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
+- name: 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
+  server: 3.251.96.193
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: n8rZ0rlTspRbKPFxPaLJ3om6ZlQGoUT2GPXNT9j1AiA=
+- name: 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
   server: 123.31.38.177
   port: 19999
   udp: true
@@ -24,14 +38,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇸🇬 新加坡 (Singapore) 01 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
+  - 🇸🇬 新加坡 (Singapore) 02 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇬 新加坡 (Singapore) 01 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
+  - 🇸🇬 新加坡 (Singapore) 02 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
