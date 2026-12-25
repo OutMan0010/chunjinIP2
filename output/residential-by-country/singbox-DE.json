@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
-      "server": "34.242.86.74",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "y9RqGlm3DxwvmFxl+wmbCcCkxdN6gnFU7RNd02+u3rs="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
       "server": "18.199.146.199",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -21,11 +13,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
-      "server": "15.224.203.46",
+      "tag": "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
+      "server": "34.242.86.74",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+      "password": "y9RqGlm3DxwvmFxl+wmbCcCkxdN6gnFU7RNd02+u3rs="
     },
     {
       "type": "selector",
@@ -33,8 +25,7 @@
       "outbounds": [
         "auto",
         "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe"
+        "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe"
       ]
     },
     {
@@ -42,8 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe"
+        "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
