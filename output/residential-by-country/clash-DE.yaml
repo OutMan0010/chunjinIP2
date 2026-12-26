@@ -5,12 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
-  server: 18.170.86.246
+  server: 54.247.204.119
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  password: HD5Ymi7yE8XPpG1WXEEyZyy/jLCQeVdwpNfCWbKN7rU=
 - name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
   server: 3.252.157.78
   port: 443
@@ -26,12 +26,12 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: x1WCLDGbNF+B51OKTuk3f3QXMUrMp3egH/0RIhX95Po=
 - name: 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  server: 15.224.203.46
+  server: 52.215.204.80
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  password: QZ3CXqhkg4R9gPFkT/NRXEJOBR3UgF9y/o0ZYZH3ul0=
 proxy-groups:
 - name: PROXIES
   type: select
