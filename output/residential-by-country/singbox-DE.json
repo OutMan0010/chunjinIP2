@@ -4,35 +4,48 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
-      "server": "52.31.255.135",
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 01 (家宽) - xiaohe",
+      "server": "157.173.16.220",
       "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
+      "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "rheinmode.rtxownerez.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
+          "short_id": "569eb4ca6edbd45f"
+        }
+      }
     },
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
-      "server": "108.131.254.105",
+      "server": "34.241.106.94",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
+      "password": "X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58="
     },
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
-      "server": "15.237.117.92",
+      "server": "108.130.116.227",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+      "password": "JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
+        "🇩🇪 德国 (Germany) 01 (家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe"
       ]
@@ -41,7 +54,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
+        "🇩🇪 德国 (Germany) 01 (家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe",
         "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe"
       ],
