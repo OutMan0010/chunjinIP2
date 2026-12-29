@@ -5,42 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
-  server: 8.211.53.194
+  server: 18.199.87.148
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
 - name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  server: 8.209.119.127
+  server: 47.254.167.157
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  server: 8.209.118.36
+- name: 🇩🇪 德国 (Germany) 03 (家宽) - xiaohe
+  server: 157.173.18.91
   port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  type: vless
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+  servername: rheinmode.rtxownerez.com
+  client-fingerprint: firefox
 - name: 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  server: 8.209.65.214
+  server: 8.211.32.247
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - name: 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
-  server: 47.87.178.171
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-- name: 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
-  server: 8.211.32.247
+  server: 8.211.53.194
   port: 443
   udp: true
   type: ss
@@ -53,10 +52,9 @@ proxy-groups:
   - AUTO
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 03 (家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,9 +62,8 @@ proxy-groups:
   proxies:
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 03 (家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
 rules:
 - MATCH,PROXIES
