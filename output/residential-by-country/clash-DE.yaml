@@ -12,40 +12,19 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
 - name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  server: 47.87.184.48
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-- name: 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  server: 47.87.185.104
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-- name: 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  server: 47.87.179.3
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-- name: 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
-  server: 47.87.184.200
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-- name: 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
   server: 8.211.49.41
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
+  server: 47.87.184.48
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,9 +33,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,8 +41,5 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
 rules:
 - MATCH,PROXIES
