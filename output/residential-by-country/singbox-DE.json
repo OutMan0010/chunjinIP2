@@ -6,10 +6,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
-      "server": "47.245.174.186",
+      "server": "34.247.66.20",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+      "password": "c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY="
     },
     {
       "type": "selector",
