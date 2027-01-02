@@ -4,25 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇵🇭 菲律宾 (Philippines) 01 (家宽) - xiaohe",
-      "server": "104.21.5.98",
+      "type": "vless",
+      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
+      "server": "104.18.2.92",
       "server_port": 443,
-      "password": "22705007-a023-4356-a056-19b2817e44f8",
+      "uuid": "538193f3-8f09-483f-9a0c-4ee2b2af9d0e",
       "tls": {
         "enabled": true,
-        "server_name": "begof-qua3.shsshbssvsb.workers.dev",
+        "server_name": "abibas.nl.eu.org",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/stream/DEVCOP/19b2817e44f8/loc-0?ed=2048",
+        "path": "/l33tLhx0SFASG4l9FERJ1g",
         "headers": {
-          "Host": "begof-qua3.shsshbssvsb.workers.dev"
+          "Host": "abibas.nl.eu.org"
         }
       }
     },
@@ -31,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇭 菲律宾 (Philippines) 01 (家宽) - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇭 菲律宾 (Philippines) 01 (家宽) - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
